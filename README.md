@@ -117,6 +117,7 @@ SKILL.md                    instructions Claude follows when used as a skill
 README.md                   this file
 scripts/backup-claude.ps1   makes the backup
 scripts/restore-claude.ps1  restores it (also copied into every backup)
+LICENSE                     MIT license
 ```
 
 A backup folder looks like this:
@@ -139,3 +140,7 @@ and don't upload it anywhere.**
 - Windows only.
 - Sign-ins are not transferred. Sign in again after restoring.
 - Session history isn't rewritten for a different user name or new project paths (see above).
+
+## License
+
+MIT. Free to use, change and share. See [LICENSE](LICENSE).
