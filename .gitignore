@@ -1,0 +1,5 @@
+﻿# Never commit a real backup: it contains your full Claude session history.
+ClaudeBackup/
+backup-log_*.txt
+manifest.json
+data/
